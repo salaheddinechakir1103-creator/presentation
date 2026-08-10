@@ -1,0 +1,6 @@
+{
+  "name": "SlideStudio AI - Modern Presentation Generator",
+  "description": "An AI-powered presentation creator that generates modern, interactive slide decks from any topic or outline, with full slide editing, Canva & PowerPoint style themes, presenter mode, and native .pptx PowerPoint export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
